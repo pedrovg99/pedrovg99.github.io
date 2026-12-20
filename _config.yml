@@ -13,7 +13,7 @@ title                    : "Pedro Villalba-González"
 title_separator          : "-"
 name                     : &name "Pedro Villalba-González"
 description              : &description "Pedro Villalba-González, experimental cosmologist at the University of British Columbia"
-url                      : # set automatically by GitHub Pages
+url                      : https://pedrovg99.github.io # set automatically by GitHub Pages
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : # set automatically by GitHub Pages
